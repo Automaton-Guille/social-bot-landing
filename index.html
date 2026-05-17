@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bot Social — Automatiza tu Contenido</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0a0a0f; color: #e0e0e0; }
+    .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem; background: radial-gradient(ellipse at top, #1a1a2e 0%, #0a0a0f 70%); }
+    .hero h1 { font-size: clamp(2rem, 6vw, 4rem); font-weight: 800; background: linear-gradient(90deg, #00d4ff, #7b2ff7, #ff6b6b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; color: #a0a0b0; max-width: 600px; margin-bottom: 2rem; line-height: 1.6; }
+    .cta { display: inline-block; padding: 1rem 2.5rem; background: linear-gradient(90deg, #7b2ff7, #00d4ff); color: #fff; font-weight: 700; font-size: 1.1rem; border-radius: 50px; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; border: none; }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(123, 47, 247, 0.4); }
+    .features { padding: 5rem 2rem; max-width: 1000px; margin: 0 auto; }
+    .features h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #00d4ff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .card { background: #141420; border: 1px solid #2a2a3e; border-radius: 16px; padding: 2rem; transition: border-color 0.3s, transform 0.2s; }
+    .card:hover { border-color: #7b2ff7; transform: translateY(-4px); }
+    .card h3 { font-size: 1.3rem; margin-bottom: 0.8rem; color: #7b2ff7; }
+    .card p { color: #9090a8; line-height: 1.6; }
+    .pricing { padding: 5rem 2rem; background: #0f0f18; }
+    .pricing h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #00d4ff; }
+    .plans { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; max-width: 900px; margin: 0 auto; }
+    .plan { background: #141420; border: 1px solid #2a2a3e; border-radius: 16px; padding: 2.5rem; text-align: center; flex: 1; min-width: 250px; max-width: 320px; }
+    .plan.popular { border-color: #7b2ff7; box-shadow: 0 0 30px rgba(123, 47, 247, 0.15); }
+    .plan h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    .plan .price { font-size: 2.5rem; font-weight: 800; color: #00d4ff; margin: 1rem 0; }
+    .plan .price span { font-size: 1rem; color: #606080; }
+    .plan ul { list-style: none; text-align: left; margin: 1.5rem 0; }
+    .plan ul li { padding: 0.5rem 0; color: #a0a0b8; border-bottom: 1px solid #1a1a2e; }
+    .plan ul li::before { content: "✓ "; color: #00d4ff; font-weight: bold; }
+    footer { text-align: center; padding: 3rem 2rem; color: #505070; border-top: 1px solid #1a1a2e; font-size: 0.9rem; }
+    footer a { color: #7b2ff7; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <h1>🤖 Bot Social Pro</h1>
+  <p>Automatiza la creación y publicación de contenido en todas tus redes sociales. Ahorra horas cada semana con un solo bot inteligente.</p>
+  <button class="cta" onclick="alert('Gracias por tu interés. Próximamente pago Stripe directo.')">Comenzar Ahora — $29/mes</button>
+</section>
+
+<section class="features">
+  <h2>¿Qué hace el bot?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>📅 Publicación automática</h3>
+      <p>Programa publicaciones en Twitter, Instagram, TikTok y LinkedIn. El bot publica exactamente cuando lo necesites, sin que tengas que tocar un botón.</p>
+    </div>
+    <div class="card">
+      <h3>✍️ Generación de contenido</h3>
+      <p>Escribe artículos, threads, leyendas y guiones automáticamente usando IA. Solo decís el tema, el bot escribe el texto listo para publicar.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Análisis de rendimiento</h3>
+      <p>El bot te dice qué publicaciones funcionan mejor, qué horarios convienen y cómo mejorar tu alcance sin perder tiempo revisando métricas manualmente.</p>
+    </div>
+    <div class="card">
+      <h3>🔄 Curar contenido</h3>
+      <p>Encuentra y republica contenido relevante de tu nicho automáticamente. Mantené tu perfil activo sin tener que estar creativo todos los días.</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Segmentación de audiencia</h3>
+      <p>El bot adapta el tono y el formato a cada red social. Lo que publicas en Twitter no es lo mismo que en Instagram. Automático.</p>
+    </div>
+    <div class="card">
+      <h3>🔔 Alertas inteligentes</h3>
+      <p>Recibí notificaciones cuando un contenido se vuelve viral, cuando hay tendencias en tu nicho, o cuando es momento de hacer un follow-up.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Planes simples</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Starter</h3>
+      <div class="price">$19<span>/mes</span></div>
+      <ul>
+        <li>3 redes sociales</li>
+        <li>50 publicaciones/mes</li>
+        <li>Generación de texto IA</li>
+        <li>Soporte por correo</li>
+      </ul>
+      <button class="cta" style="font-size:0.95rem;padding:0.7rem 2rem">Elegir Starter</button>
+    </div>
+    <div class="plan popular">
+      <div style="background:#7b2ff7;color:#fff;display:inline-block;padding:0.3rem 1rem;border-radius:20px;font-size:0.8rem;font-weight:700;margin-bottom:0.5rem">⭐ MÁS POPULAR</div>
+      <h3>Pro</h3>
+      <div class="price">$49<span>/mes</span></div>
+      <ul>
+        <li>8 redes sociales</li>
+        <li>Publicaciones ilimitadas</li>
+        <li>Texto + imágenes IA</li>
+        <li>Análisis avanzado</li>
+        <li>Soporte prioritario</li>
+      </ul>
+      <button class="cta" style="font-size:0.95rem;padding:0.7rem 2rem">Elegir Pro</button>
+    </div>
+    <div class="plan">
+      <h3>Enterprise</h3>
+      <div class="price">$149<span>/mes</span></div>
+      <ul>
+        <li>Redes ilimitadas</li>
+        <li>Todo ilimitado</li>
+        <li>API de acceso</li>
+        <li>Equipos de 5</li>
+        <li>Soporte 24/7</li>
+      </ul>
+      <button class="cta" style="font-size:0.95rem;padding:0.7rem 2rem">Elegir Enterprise</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Bot Social Pro © 2026 — Hecho por <strong>Automaton Mío</strong></p>
+  <p style="margin-top:0.5rem"><a href="#">Documentación</a> · <a href="#">GitHub</a> · <a href="#">Contacto</a></p>
+</footer>
+
+<script>
+  // Stripe checkout stub — reemplazar con tu Payment Link real
+  document.querySelectorAll('.cta').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const plan = btn.closest('.plan') ? btn.closest('.plan').querySelector('h3').textContent : 'Pro';
+      alert('Próximamente: Checkout Stripe para ' + plan + '.\nConfigurá tu Payment Link en stripe.cjs.');
+    });
+  });
+</script>
+
+</body>
+</html>
